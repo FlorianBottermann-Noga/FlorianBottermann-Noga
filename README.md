@@ -2,6 +2,10 @@
 
 Hier findest du meine Programme: [Alias](https://github.com/FlorianBottermann-Noga/Alias), [Druckreif](https://github.com/FlorianBottermann-Noga/Druckreif), [Publisher](https://github.com/FlorianBottermann-Noga/Publisher), [Riegel](https://github.com/FlorianBottermann-Noga/Riegel), [Sentimental](https://github.com/FlorianBottermann-Noga/Sentimental) und [Wichtel](https://github.com/FlorianBottermann-Noga/Wichtel).
 
+## Private Projekte
+
+Alle Programme hier sind rein private Projekte. Sie sind außerhalb meiner Arbeitszeit und ausschließlich mit privaten Ressourcen entstanden und haben nichts mit meiner beruflichen Tätigkeit in der öffentlichen Verwaltung zu tun.
+
 ## Haftungsausschluss
 
 Ich habe diese Programme nach bestem Wissen und Gewissen entwickelt, getestet und optimiert, auch mit Hilfe von künstlicher Intelligenz. Trotzdem kann mein Code Fehler enthalten. **Du nutzt meine Software auf eigenes Risiko.** Sichere deine Daten regelmäßig und prüfe wichtige Ergebnisse selbst.
@@ -11,6 +15,10 @@ Ich stelle die Programme kostenlos und ohne Gewähr bereit. Die Haftung für Sch
 Nicht ausgeschlossen ist die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, für arglistig verschwiegene Mängel sowie nach dem Produkthaftungsgesetz und anderen zwingenden Vorschriften.
 
 Hat ein Programm eigene Nutzungsbedingungen, gehen sie diesem Hinweis vor. Lizenz und Einzelheiten stehen im jeweiligen Repository.
+
+## Private projects
+
+All programs here are purely private projects. I created them outside my working hours, using private resources only, and they have nothing to do with my professional work in public administration.
 
 ## Disclaimer
 
