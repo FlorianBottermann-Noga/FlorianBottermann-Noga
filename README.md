@@ -1,16 +1,33 @@
-## Hi there 👋
+# Florian Bottermann-Noga
 
-<!--
-**FlorianBottermann-Noga/FlorianBottermann-Noga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hier findest du meine Programme: [Alias](https://github.com/FlorianBottermann-Noga/Alias), [Druckreif](https://github.com/FlorianBottermann-Noga/Druckreif), [Publisher](https://github.com/FlorianBottermann-Noga/Publisher), [Riegel](https://github.com/FlorianBottermann-Noga/Riegel), [Sentimental](https://github.com/FlorianBottermann-Noga/Sentimental) und [Wichtel](https://github.com/FlorianBottermann-Noga/Wichtel).
 
-Here are some ideas to get you started:
+## Haftungsausschluss
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ich habe diese Programme nach bestem Wissen und Gewissen entwickelt, getestet und optimiert, auch mit Hilfe von künstlicher Intelligenz. Trotzdem kann mein Code Fehler enthalten. **Du nutzt meine Software auf eigenes Risiko.** Sichere deine Daten regelmäßig und prüfe wichtige Ergebnisse selbst.
+
+Ich stelle die Programme kostenlos und ohne Gewähr bereit. Die Haftung für Schäden aus der Nutzung ist ausgeschlossen, soweit das Gesetz das zulässt, etwa für Schäden durch Fehler im Code, Datenverlust, Ausfälle oder falsche Ergebnisse.
+
+Nicht ausgeschlossen ist die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, für arglistig verschwiegene Mängel sowie nach dem Produkthaftungsgesetz und anderen zwingenden Vorschriften.
+
+Hat ein Programm eigene Nutzungsbedingungen, gehen sie diesem Hinweis vor. Lizenz und Einzelheiten stehen im jeweiligen Repository.
+
+## Disclaimer
+
+I have developed, tested and optimised these programs to the best of my knowledge and belief, also with the help of artificial intelligence. My code may still contain errors. **You use my software at your own risk.** Back up your data regularly and check important results yourself.
+
+I provide the programs free of charge and without warranty. Liability for damage arising from their use is excluded as far as the law allows, for example for damage caused by errors in the code, data loss, outages or wrong results.
+
+Liability is not excluded for intent and gross negligence, for injury to life, body or health, for defects that were fraudulently concealed, or under the German Product Liability Act and other mandatory law. If the language versions differ, the German one applies.
+
+If a program has its own terms of use, they take precedence over this note. Licence and details are in each repository.
+
+## Kontakt
+
+Florian Bottermann-Noga<br>
+Im Hufschmied 8<br>
+45894 Gelsenkirchen<br>
+Nordrhein-Westfalen, Deutschland
+
+E-Mail: [mail@bottermann-noga.com](mailto:mail@bottermann-noga.com)<br>
+Website: [bottermann-noga.com](https://bottermann-noga.com)
