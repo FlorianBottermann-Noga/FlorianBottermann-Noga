@@ -2,6 +2,10 @@
 
 Hier findest du meine Programme: [Alias](https://github.com/FlorianBottermann-Noga/Alias), [Druckreif](https://github.com/FlorianBottermann-Noga/Druckreif), [Publisher](https://github.com/FlorianBottermann-Noga/Publisher), [Riegel](https://github.com/FlorianBottermann-Noga/Riegel), [Sentimental](https://github.com/FlorianBottermann-Noga/Sentimental) und [Wichtel](https://github.com/FlorianBottermann-Noga/Wichtel).
 
+## Open Source
+
+Alle sechs Programme sind Open Source unter der [GNU General Public License, Version 3](https://www.gnu.org/licenses/gpl-3.0.html). Du darfst sie kostenlos nutzen, ansehen, ändern und weitergeben, auch beruflich. Wer sie weitergibt, gibt den Quelltext unter derselben Lizenz mit.
+
 ## Private Projekte
 
 Alle Programme hier sind rein private Projekte. Sie sind außerhalb meiner Arbeitszeit und ausschließlich mit privaten Ressourcen entstanden und haben nichts mit meiner beruflichen Tätigkeit in der öffentlichen Verwaltung zu tun.
@@ -15,6 +19,10 @@ Ich stelle die Programme kostenlos und ohne Gewähr bereit. Die Haftung für Sch
 Nicht ausgeschlossen ist die Haftung bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, für arglistig verschwiegene Mängel sowie nach dem Produkthaftungsgesetz und anderen zwingenden Vorschriften.
 
 Hat ein Programm eigene Nutzungsbedingungen, gehen sie diesem Hinweis vor. Lizenz und Einzelheiten stehen im jeweiligen Repository.
+
+## Open source
+
+All six programs are open source under the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html). You may use, study, change and share them free of charge, also at work. Whoever passes them on includes the source code under the same licence.
 
 ## Private projects
 
